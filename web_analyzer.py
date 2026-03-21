@@ -90,6 +90,7 @@ try:
     response.raise_for_status()  # Ensures the request was successful 
     soup = BeautifulSoup(response.text, 'html.parser') 
     print(f"Successfully fetched content from {url}")
+    print(soup.prettify())
 
     # Counts no.of tags
     headings_count, links_count, paragraphs_count = countHTMLTags()
